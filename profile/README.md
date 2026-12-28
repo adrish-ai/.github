@@ -1,41 +1,37 @@
 <p align="center">
   <a href="https://adrish.app">
-    <img src="https://adrish.app/brand/adrish-app-icon-glossy.png" alt="Adrish AI" width="84" />
+    <img src="https://adrish.app/brand/adrish-app-icon-glossy.png" alt="Adrish AI" width="80" />
   </a>
 </p>
 
 <h1 align="center">Adrish AI</h1>
 
 <p align="center">
-  <strong>Your invisible real-time AI interview agent for macOS &amp; Windows.</strong><br/>
-  Voice-built career memory · Live answer steering · Native full-screen share privacy · Zero meeting bots.
+  <strong>Open-source developer tools for architecture design reviews, low-latency streaming STT benchmarking, and technical interview mastery.</strong>
 </p>
 
 <p align="center">
-  <a href="https://adrish.app"><strong>Website</strong></a> ·
-  <a href="https://adrish.app/compare"><strong>Compare 2027 Interview Tools</strong></a> ·
-  <a href="https://dashboard.adrish.app"><strong>Dashboard</strong></a> ·
+  <a href="https://adrish.app"><strong>adrish.app</strong></a> ·
+  <a href="https://adrish.app/compare"><strong>Tool Comparison</strong></a> ·
   <a href="https://www.youtube.com/@Adrish-ai"><strong>YouTube (@Adrish-ai)</strong></a>
 </p>
 
 ---
 
-### Open-Source Interview Prep Suite
+### Flagship Open-Source Tools
 
-- **[`interview-wpm-pacing-cli`](https://github.com/Adrish-ai/interview-wpm-pacing-cli)** — Zero-dependency offline Python CLI measuring spoken interview pace (`125–155 WPM`), filler-word rate, quantified metrics, and STAR coverage.
-- **[`system-design-capacity-estimator`](https://github.com/Adrish-ai/system-design-capacity-estimator)** — Back-of-the-envelope System Design CLI calculating avg/peak QPS, 5-year storage, bandwidth (Mbps/Gbps), Redis cache RAM, and DB shard counts.
-- **[`star-story-bank-cli`](https://github.com/Adrish-ai/star-story-bank-cli)** — Local Markdown/JSON STAR behavioral story bank that tags your real career stories by competency (`ownership`, `conflict`, `scale`, `latency`) and matches prompts fast.
-- **[`awesome-system-design-star-interviews`](https://github.com/Adrish-ai/awesome-system-design-star-interviews)** — Curated System Design latency & capacity numbers, architecture trade-off cheat matrix, and 25 Senior/Staff STAR prompts.
-- **[`coding-interview-patterns-checklist`](https://github.com/Adrish-ai/coding-interview-patterns-checklist)** — Master lookup table of 16 algorithmic coding interview patterns with trigger cues, baseline-to-optimal progressions, and Big-O complexity.
-
-### Why Candidates Choose [Adrish AI](https://adrish.app)
-- **Native Screen-Share Privacy:** Runs privately below your webcam on macOS & Windows — stays completely off Zoom, Google Meet, Microsoft Teams, and recordings.
-- **Voice-Built Story Bank:** Speak your real career stories once (in 8 languages); Adrish remembers your metrics across every round and prepares likely follow-ups ahead of time.
-- **Live Answer Steering:** Shift format or depth (`+ Example`, `+ Metric`, `Trade-Off`, `Shorter`) without your current spoken sentence jumping.
-- **Flexible Billing:** Cancel-anytime Monthly Pro (`$29/mo`) or non-expiring Interview Credits with a `+10m` grace shield.
+| Repository | What It Does | Install / Run |
+|---|---|---|
+| **[`design-doc-lint`](https://github.com/adrish-ai/design-doc-lint)** | Linter & GitHub Action for Architecture RFCs / ADRs (SARIF 2.1.0, Mermaid validation, unquantified scale claims, QPS x payload math check) | `pipx install git+https://github.com/adrish-ai/design-doc-lint.git` |
+| **[`local-stt-bench`](https://github.com/adrish-ai/local-stt-bench)** | Reproducible streaming Speech-to-Text latency (`TTFT`, `p99`, `RTF`) & technical-jargon WER benchmark harness (`whisper.cpp`, `faster-whisper`, `mlx-whisper`) | `pipx install git+https://github.com/adrish-ai/local-stt-bench.git` |
+| **[`system-design-capacity-estimator`](https://github.com/adrish-ai/system-design-capacity-estimator)** | Spec-driven `capest` CLI with 10 real workload specs, AWS vs. R2 cloud SKU cost mapping, p99 fan-out tail latency, and Mermaid RFC export | `pipx install git+https://github.com/adrish-ai/system-design-capacity-estimator.git` |
+| **[`interview-wpm-pacing-cli`](https://github.com/adrish-ai/interview-wpm-pacing-cli)** | `speech-pace` CLI for SRT/VTT/Whisper-JSON per-segment WPM drift, ASCII sparklines, and 16-bit PCM WAV dead-air pause detection | `pipx install git+https://github.com/adrish-ai/interview-wpm-pacing-cli.git` |
+| **[`star-story-bank-cli`](https://github.com/adrish-ai/star-story-bank-cli)** | Local-first Markdown + YAML brag-doc & STAR manager (`starbank`) with Okapi BM25 search, Staff-level rubric linter & promo-packet export | `pipx install git+https://github.com/adrish-ai/star-story-bank-cli.git` |
+| **[`coding-interview-patterns-checklist`](https://github.com/adrish-ai/coding-interview-patterns-checklist)** | Runnable reference implementations + `pattern-drill` CLI stub generator for all 16 core algorithmic patterns | `pipx install git+https://github.com/adrish-ai/coding-interview-patterns-checklist.git` |
+| **[`awesome-system-design-star-interviews`](https://github.com/adrish-ai/awesome-system-design-star-interviews)** | Machine-validated primary-source latency numbers & engineering postmortems JSON dataset (`validate_dataset.py` CI) | `python3 scripts/validate_dataset.py` |
 
 ---
 
 <p align="center">
-  Questions? Reach us at <a href="mailto:support@adrish.app">support@adrish.app</a> · <a href="https://adrish.app">adrish.app</a>
+  Built by the team behind <a href="https://adrish.app">Adrish AI</a> · <a href="mailto:support@adrish.app">support@adrish.app</a>
 </p>
